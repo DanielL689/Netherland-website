@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- WD Lesson 2.6: 
+     How can we create a website?
+     How can we add CSS to a web page? -->
+
+<!-- Resources 
+     https://slickplan.com/blog/types-of-website-structure 
+     https://www.w3schools.com/css/css_website_layout.asp
+     https://www.w3schools.com/css/default.asp 
+     https://www.w3schools.com/css/css_howto.asp
+-->
+<html>
+  <head>
+    <title>WD Lesson 2.6 Practical</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="script.js"></script>
+    <style>
+      /* Challenge 6: Using internal styling,  change the color of the web page.
+       body{
+         background-color: aliceblue;
+         }
+      /* Further challenges are located in style.css  */
+
+      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
+                       Modify the heading in the banner container appropriately to match the topic of the web page.
+                       Modify the image included to match the topic of the web page.
+                       Provide an appropriate paragraph to the main container to match the topic of the web page.
+
+      */
+      
+    </style>
+  </head>
+  <body>
+    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+<a href"index.html">Home</a>
+<a href"html.html">HTML</a>
+<a href"css.html">CSS</a>
+<a href"js.html">JavaScript</a>
+    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
+<div id="banner">
+     <h1>CSS</h1>
+</div>
+     
+    <div class="main">
+      <!-- Challenge 3: Add the image of webicons.png-->
+         <img src="css.png" style="height:200px">
+      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
+         
+      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
+ <p>Web development is the process of building, creating, and maintaining websites and web applications that run online on a browser.
+At the core of front-end web development are three foundational technologies that work together to bring a webpage to life: HTML, CSS, and JavaScript.
+HTML (HyperText Markup Language) serves as the structural skeleton of a website, defining the basic content and layout elements such as headings, paragraphs, links, and images.
+CSS (Cascading Style Sheets) acts as the visual designer, controlling the presentation, styling, colors, fonts, and responsive layouts to make the site aesthetically pleasing across different devices.
+Finally, JavaScript provides interactivity and dynamic behavior, enabling features like clickable buttons, animated graphics, form validations, and real-time content updates without needing to reload the page.
+Together, these three languages form the backbone of the modern web experience.</p>
+    </div>
+
+  </body>
