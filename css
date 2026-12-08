@@ -1,0 +1,29 @@
+.container {
+    display:flex;
+}
+
+#banner {
+    background-color: #009216;
+    color: aliceblue;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#nav a{
+    background-color: #00c04a;
+    color: white;
+    padding:20px;
+    flex:1;
+    text-decoration: none;
+    text
+}
+
+body{
+    background-color:#00FF32;
+}
+
+p{
+    background-color:#8FFFBA ;
+    padding:10px;
+}
